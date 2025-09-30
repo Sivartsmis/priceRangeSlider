@@ -1,6 +1,7 @@
 * {
     margin: 0;
     padding: 0;
+    
 }
 
 body {
@@ -8,7 +9,7 @@ body {
     align-items: center;
     justify-content: center;
     min-height: 100vh;
-    background-color: bisque;
+    background-color: #fff;
     flex-direction: column;
 }
 
@@ -19,6 +20,7 @@ section {
     padding: 20px;
     transition: 0.2s;
     width: 600px;
+    background-color: bisque;
 }
 
 section:hover {
@@ -42,7 +44,7 @@ header h1 {
 }
 
 .price-input-container {
-    width: 100%;
+    width: 80%;
 }
 
 .price-field {
